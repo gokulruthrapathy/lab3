@@ -1,7 +1,3 @@
-# ==========================
-# Lab 03 – Adapted to features_raw.csv
-# Solutions for A1–A9
-# ==========================
 
 import pandas as pd
 import numpy as np
@@ -148,3 +144,4 @@ if __name__ == "__main__":
     print("A6) Test accuracy:", test_acc)
     print("A7) Prediction for first test sample:", sample_pred)
     print("A9) Metrics:", metrics_result)
+
